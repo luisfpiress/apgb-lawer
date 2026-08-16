@@ -1,0 +1,24 @@
+{
+  "name": "apgb-advogados",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/content": "^3.15.2",
+    "@nuxt/fonts": "^0.14.0",
+    "@nuxtjs/robots": "^6.1.4",
+    "@nuxtjs/sitemap": "^8.3.4",
+    "better-sqlite3": "^12.11.1",
+    "nuxt": "4.4.5",
+    "vue": "^3.5.0"
+  }
+}

@@ -1,0 +1,532 @@
+{
+  "meta": {
+    "escritorio": "APGB Advogados — Almeida Pais, Gasperini & Borges",
+    "email": "apgbadvogados@gmail.com",
+    "whatsapp": "+55 11 91601-8848",
+    "whatsappLink": "https://wa.me/5511916018848",
+    "endereco": "Rua Belgrado, 142 — Vila Moinho Velho, São Paulo/SP",
+    "atendimento": "Segunda a sexta, 9h às 18h",
+    "rodapeLegal": "Conteúdo informativo · Provimento 205/2021 OAB"
+  },
+  "hero": {
+    "titulo": [
+      "Estratégia jurídica",
+      "na velocidade",
+      "{palavraAlternante}"
+    ],
+    "palavrasAlternantes": [
+      "dos negócios.",
+      "das decisões.",
+      "da sua vida."
+    ],
+    "intervaloMs": 3200,
+    "subtitulo": "Assessoria jurídica moderna e estratégica para empresas e para pessoas: organizamos juridicamente cada situação, prevenimos riscos e conduzimos suas decisões com segurança.",
+    "cta": {
+      "rotulo": "Fale com nossa equipe",
+      "href": "https://wa.me/5511916018848"
+    }
+  },
+  "escritorio": {
+    "rotulo": "01 — O escritório",
+    "titulo": "Advocacia que antecede a **decisão.**",
+    "texto": "Combinamos rigor técnico e visão estratégica para oferecer uma advocacia à altura da complexidade dos negócios e da vida de nossos clientes. Atendemos empresas, empresários e pessoas físicas com o mesmo padrão: análise profunda, decisões bem fundamentadas e soluções construídas sob medida. Não nos limitamos a reagir a conflitos; antecipamos riscos, orientamos escolhas e protegemos o que mais importa: a estabilidade dos negócios e a segurança do patrimônio de quem confia em nosso trabalho.",
+    "cta": {
+      "rotulo": "Baixar portfólio (PDF)",
+      "href": "/APGB-Portfolio.pdf"
+    }
+  },
+  "metodo": {
+    "rotulo": "02 — Como atuamos",
+    "titulo": "Do diagnóstico à decisão segura.",
+    "apoio": "Consultoria, prevenção e contencioso em um só lugar, com estratégia definida, prazos claros e canal direto com o sócio responsável.",
+    "etapas": [
+      {
+        "n": "01",
+        "titulo": "Diagnóstico",
+        "texto": "Análise técnica do cenário, dos documentos e dos riscos concretos do seu caso."
+      },
+      {
+        "n": "02",
+        "titulo": "Estratégia",
+        "texto": "Plano jurídico com alternativas, prazos e impacto esperado — no negócio ou no patrimônio."
+      },
+      {
+        "n": "03",
+        "titulo": "Execução",
+        "texto": "Condução consultiva ou contenciosa, com o sócio responsável no comando da demanda."
+      },
+      {
+        "n": "04",
+        "titulo": "Acompanhamento",
+        "texto": "Relatórios de andamento em linguagem clara e revisão contínua da estratégia."
+      }
+    ]
+  },
+  "areasSecao": {
+    "rotulo": "03 — Áreas de atuação",
+    "titulo": "Uma frente para cada necessidade.",
+    "apoio": "Atuação consultiva, preventiva e contenciosa em cada uma delas."
+  },
+  "areas": [
+    {
+      "n": "01",
+      "titulo": "Direito Empresarial",
+      "icone": "corporate_fare",
+      "publico": "Empresas",
+      "texto": "Estruturação societária, holding, compliance, recuperação judicial e blindagem patrimonial.",
+      "descricao": "Atuação preventiva e estratégica para identificar e antecipar riscos jurídicos da atividade empresarial, orientando empresários e gestores quanto às melhores práticas para a condução segura dos negócios — na consultoria e no contencioso.",
+      "servicos": [
+        "Estruturação societária e organizacional",
+        "Criação e aperfeiçoamento de grupos econômicos (holding)",
+        "Gestão e reestruturação de empresas",
+        "Planejamento e procedimentos internos",
+        "Controle de documentos indispensáveis à atividade",
+        "Diretrizes de acompanhamento e monitoramento (compliance)",
+        "Plano e processo de recuperação judicial e falência",
+        "Recuperação de ativos por via extrajudicial e judicial",
+        "Arbitragem empresarial",
+        "Blindagem patrimonial do sócio frente a dívidas da empresa"
+      ]
+    },
+    {
+      "n": "02",
+      "titulo": "Direito Trabalhista",
+      "icone": "badge",
+      "publico": "Empresas",
+      "texto": "Rotinas preventivas, contencioso em todas as instâncias e redução de passivo.",
+      "descricao": "Suporte jurídico em todas as etapas da relação de trabalho — da admissão à rescisão —, com orientação de gestores, estruturação de práticas internas e defesa técnica em todas as fases processuais.",
+      "servicos": [
+        "Implantação de rotinas preventivas",
+        "Gestão e planejamento das rotinas trabalhistas internas",
+        "Planos de cargos e salários",
+        "Mediação para distrato do contrato de trabalho",
+        "Homologação de acordo extrajudicial",
+        "Ações, defesas, audiências, recursos e gestão de processos",
+        "Sustentação oral nos TRTs e Tribunais Superiores (TST/STF)",
+        "Capacitação de prepostos para audiências",
+        "Resgate de ativos: bloqueios, depósitos e compensação de créditos",
+        "Execução com foco na redução do passivo",
+        "Direito coletivo: negociações e dissídios",
+        "Defesa em processos administrativos (MTE, MPT, INSS)"
+      ]
+    },
+    {
+      "n": "03",
+      "titulo": "Direito Civil",
+      "icone": "gavel",
+      "publico": "Empresas e pessoas",
+      "texto": "Contratos, responsabilidade civil, recuperação de créditos e demandas pessoais do empresário.",
+      "descricao": "Assessoria nas relações privadas entre pessoas físicas e jurídicas: obrigações, contratos, responsabilidade civil e direitos reais, com foco na prevenção de conflitos e na solução técnica de controvérsias.",
+      "servicos": [
+        "Ações judiciais, defesas, audiências, recursos e sustentações orais",
+        "Confecção e análise de contratos",
+        "Verificação de riscos inerentes à atividade",
+        "Registro de marcas, patentes e direitos autorais",
+        "Recuperação de créditos: cobrança extrajudicial e judicial",
+        "Sustação e anulação de créditos de protestos indevidos",
+        "Consultoria e assessoria contratual imobiliária",
+        "Convenções de condomínio e minutas de compra e venda",
+        "Inventário, divórcio, união estável, guarda, tutela, curatela e adoção"
+      ]
+    },
+    {
+      "n": "04",
+      "titulo": "Direito Consumerista",
+      "icone": "shopping_bag",
+      "publico": "Empresas",
+      "texto": "Adequação ao CDC, TACs, apoio ao SAC e redução de condenações.",
+      "descricao": "Suporte preventivo e contencioso nas relações de consumo, adequando as práticas da empresa à legislação e conduzindo demandas administrativas e judiciais com foco em minimizar prejuízos.",
+      "servicos": [
+        "Atuação judicial, consultiva e preventiva nas relações de consumo",
+        "Elaboração e revisão de contratos e textos publicitários",
+        "Procedimentos internos de conformidade com o CDC",
+        "Procedimentos administrativos e Termos de Ajustamento de Conduta",
+        "Suporte ao SAC para composições amigáveis e desjudicialização"
+      ]
+    },
+    {
+      "n": "05",
+      "titulo": "Direito de Família",
+      "icone": "diversity_3",
+      "publico": "Pessoas",
+      "texto": "Planejamento familiar e sucessório, divórcio, guarda e partilha de bens.",
+      "descricao": "Condução de demandas familiares com rigor técnico e sensibilidade, buscando soluções consensuais e, quando necessário, a via judicial para proteger direitos pessoais e patrimoniais.",
+      "servicos": [
+        "Planejamento familiar",
+        "Mediação de conflitos",
+        "Sucessão e herança",
+        "Alimentos e pensão alimentícia",
+        "Divórcio amigável e litigioso; dissolução de união estável",
+        "Partilha de bens, inventário, testamento e planejamento sucessório",
+        "Regulamentação de guarda dos filhos",
+        "Relações pessoais e patrimoniais",
+        "Convenção antenupcial e regime de bens"
+      ]
+    },
+    {
+      "n": "06",
+      "titulo": "Direito Criminal",
+      "icone": "balance",
+      "publico": "Empresas e pessoas",
+      "texto": "Defesa técnica, habeas corpus e acompanhamento investigatório.",
+      "descricao": "Assessoria em demandas criminais, na orientação preventiva e na defesa técnica em investigações e processos, considerando os impactos pessoais e profissionais envolvidos.",
+      "servicos": [
+        "Habeas corpus",
+        "Obtenção de liminares",
+        "Acompanhamento em delegacias, flagrante e prisão preventiva",
+        "Pedido de liberdade provisória",
+        "Relaxamento de flagrante",
+        "Acompanhamento processual",
+        "Defesas e recursos"
+      ]
+    },
+    {
+      "n": "07",
+      "titulo": "Direito Imobiliário",
+      "icone": "home_work",
+      "publico": "Empresas e pessoas",
+      "texto": "Incorporação, regularização, registros, locação e ações possessórias.",
+      "descricao": "Análise e estruturação de operações imobiliárias e condução de demandas judiciais e extrajudiciais, prevenindo conflitos por irregularidades documentais, contratuais ou registrais.",
+      "servicos": [
+        "Incorporação imobiliária",
+        "Regularização de imóveis rurais e urbanos",
+        "Registros, averbações e retificações em cartório",
+        "Responsabilidade ambiental",
+        "Assessoria na compra e venda de imóveis",
+        "Ações possessórias, usucapião e desapropriação",
+        "Locação de imóveis",
+        "Regularização fundiária"
+      ]
+    },
+    {
+      "n": "08",
+      "titulo": "Direito Condominial",
+      "icone": "apartment",
+      "publico": "Condomínios",
+      "texto": "Assessoria a síndicos e administradoras, inadimplência e conflitos.",
+      "descricao": "Suporte consultivo e contencioso a condomínios, síndicos e administradoras, com foco na segurança jurídica da gestão e na harmonização das relações entre condôminos.",
+      "servicos": [
+        "Mediação e resolução de conflitos",
+        "Infrações e penalidades",
+        "Inadimplência condominial",
+        "Renovação e revisão de contratos",
+        "Direito do síndico: atribuições, obrigações e gestão",
+        "Direitos e deveres dos condôminos e uso das áreas comuns",
+        "Administração: balanços, prestação de contas e cobrança de taxas"
+      ]
+    },
+    {
+      "n": "09",
+      "titulo": "Direito da Saúde",
+      "icone": "health_and_safety",
+      "publico": "Pessoas",
+      "texto": "Cobertura de tratamentos, negativas de planos e responsabilidade médica.",
+      "descricao": "Condução de demandas administrativas e judiciais para assegurar acesso a tratamentos, procedimentos e medicamentos, junto a operadoras, instituições de saúde e ao SUS.",
+      "servicos": [
+        "Fornecimento de medicamentos de alto custo",
+        "Autorização de cirurgias e tratamentos negados por planos",
+        "Custeio de tratamentos e terapias especializadas",
+        "Cobertura de exames e procedimentos",
+        "Defesa de pacientes frente a operadoras",
+        "Ações contra negativa de atendimento",
+        "Medicamentos e tratamentos pelo SUS",
+        "Responsabilidade médica e hospitalar",
+        "Demandas perante operadoras e órgãos reguladores"
+      ]
+    },
+    {
+      "n": "10",
+      "titulo": "Direitos TEA",
+      "icone": "psychology",
+      "publico": "Pessoas e famílias",
+      "texto": "Terapias especializadas, inclusão escolar e benefícios assistenciais.",
+      "descricao": "Defesa dos direitos das pessoas com Transtorno do Espectro Autista e de suas famílias, assegurando tratamento adequado, acompanhamento educacional e acesso a políticas públicas.",
+      "servicos": [
+        "Terapias especializadas (ABA, fonoaudiologia, terapia ocupacional)",
+        "Demandas contra planos por negativa ou limitação de terapias",
+        "Fornecimento de medicamentos e tratamentos necessários",
+        "Acompanhante terapêutico (AT) em ambiente escolar",
+        "Direito à inclusão e adaptação escolar",
+        "Benefícios assistenciais (BPC/LOAS)",
+        "Orientação jurídica às famílias",
+        "Acesso a políticas públicas de saúde e educação",
+        "Inclusão social e acessibilidade"
+      ]
+    },
+    {
+      "n": "11",
+      "titulo": "Direito Previdenciário",
+      "icone": "elderly",
+      "publico": "Pessoas e empresas",
+      "texto": "Benefícios, revisões, planejamento de aposentadoria e defesa junto ao INSS.",
+      "descricao": "Orientação e condução de demandas previdenciárias na esfera administrativa e judicial, do requerimento de benefícios ao planejamento da aposentadoria de sócios e colaboradores.",
+      "servicos": [
+        "Requerimento e recurso administrativo de benefícios",
+        "Aposentadorias: tempo de contribuição, idade e especial",
+        "Auxílio por incapacidade e auxílio-acidente",
+        "Pensão por morte e benefícios de dependentes",
+        "Revisão de benefícios concedidos",
+        "Benefício assistencial (BPC/LOAS)",
+        "Planejamento previdenciário de sócios e gestores",
+        "Defesa em processos junto ao INSS",
+        "Contagem e averbação de tempo de contribuição"
+      ]
+    },
+    {
+      "n": "12",
+      "titulo": "Compliance e LGPD",
+      "icone": "verified_user",
+      "publico": "Empresas",
+      "texto": "Programas de integridade, adequação à LGPD e treinamento de equipes.",
+      "descricao": "Estruturação de diretrizes internas de acompanhamento e monitoramento, com adequação da empresa às normas de proteção de dados e às boas práticas de integridade corporativa.",
+      "servicos": [
+        "Diagnóstico de integridade e mapa de riscos",
+        "Elaboração de código de conduta e políticas internas",
+        "Canal de denúncias e investigações internas",
+        "Mapeamento de dados pessoais e registro de operações",
+        "Adequação de contratos e avisos de privacidade à LGPD",
+        "Plano de resposta a incidentes de segurança",
+        "Treinamento de gestores e equipes",
+        "Auditorias periódicas e relatórios de conformidade"
+      ]
+    },
+    {
+      "n": "13",
+      "titulo": "Direito Tributário",
+      "icone": "receipt_long",
+      "publico": "Empresas e pessoas",
+      "texto": "Planejamento fiscal, defesas administrativas e recuperação de créditos.",
+      "descricao": "Atuação consultiva e contenciosa em matéria tributária, do enquadramento fiscal da atividade à defesa em autos de infração e à recuperação de valores pagos indevidamente.",
+      "servicos": [
+        "Planejamento tributário e revisão de enquadramento fiscal",
+        "Defesas e recursos administrativos",
+        "Ações judiciais tributárias e mandados de segurança",
+        "Recuperação de créditos e restituição de indébitos",
+        "Parcelamentos e transações tributárias",
+        "Consultoria em obrigações acessórias",
+        "Sucessão empresarial com eficiência tributária",
+        "Defesa em execuções fiscais"
+      ]
+    },
+    {
+      "n": "14",
+      "titulo": "Assessoria Jurídica Empresarial",
+      "icone": "handshake",
+      "publico": "Empresas",
+      "texto": "Acompanhamento jurídico contínuo, com sócio dedicado ao seu negócio.",
+      "descricao": "Contrato de assessoria mensal para empresas que precisam de suporte jurídico permanente: apoio às decisões do dia a dia, revisão de documentos e prevenção de conflitos, com previsibilidade de custo.",
+      "servicos": [
+        "Suporte jurídico contínuo às decisões do negócio",
+        "Revisão e elaboração de contratos recorrentes",
+        "Pareceres e orientações por escrito",
+        "Acompanhamento de rotinas societárias e trabalhistas",
+        "Gestão preventiva de riscos e passivos",
+        "Interlocução com contabilidade e demais assessorias",
+        "Relatórios periódicos de pendências jurídicas",
+        "Reuniões estratégicas programadas"
+      ]
+    },
+    {
+      "n": "15",
+      "titulo": "Propriedade Intelectual",
+      "icone": "copyright",
+      "publico": "Empresas e pessoas",
+      "texto": "Marcas, patentes, direitos autorais e defesa contra uso indevido.",
+      "descricao": "Proteção dos ativos intangíveis do negócio: registro e manutenção de marcas e patentes, contratos de licenciamento e atuação contra violações e concorrência desleal.",
+      "servicos": [
+        "Registro e acompanhamento de marcas no INPI",
+        "Patentes, desenhos industriais e programas de computador",
+        "Direitos autorais e cessão de direitos",
+        "Contratos de licenciamento, franquia e transferência de tecnologia",
+        "Oposições, nulidades e recursos administrativos",
+        "Defesa contra uso indevido de marca e concorrência desleal",
+        "Auditoria de portfólio de ativos intangíveis"
+      ]
+    }
+  ],
+  "manifesto": {
+    "rotulo": "04 — Manifesto",
+    "titulo": "Somos presentes.",
+    "paragrafos": [
+      "Somos estratégicos, técnicos, atenciosos e dedicados. Somos especialistas, mas, acima de tudo, somos presentes.",
+      "Nossa jornada é guiada pela escuta, porque acreditamos que uma advocacia verdadeiramente estratégica começa antes da resposta: começa em compreender.",
+      "Unimos olhar técnico e sensibilidade humana para enxergar cada caso em sua totalidade, com clareza, transparência e atenção a cada detalhe.",
+      "Acreditamos que é tempo de uma advocacia que ouve antes de responder, que compreende antes de agir e que atua hoje pensando no resultado de amanhã.",
+      "Cuidamos de cada detalhe. Enfrentamos cada obstáculo. Construímos cada estratégia com propósito.",
+      "Porque, para nós, estar ao lado de quem confia em nosso trabalho significa caminhar juntos, pela mesma causa, com dedicação, presença e compromisso."
+    ],
+    "fecho": "Esse é o nosso compromisso."
+  },
+  "socios": {
+    "rotulo": "05 — Sócios fundadores",
+    "titulo": "Quem assina é quem conduz.",
+    "apoio": "O escritório foi fundado por Beatriz Gasperini, Fernando Borges e Raphaella de Almeida Pais, advogados que compartilham a visão de uma advocacia moderna, estratégica e comprometida com a excelência. A atuação conjunta dos fundadores permite uma abordagem multidisciplinar na condução de cada demanda.",
+    "lista": [
+      {
+        "nome": "Raphaella de Almeida Pais",
+        "papel": "Sócia fundadora",
+        "imagem": "/img/socia-raphaella.jpg",
+        "bio": "Sólida formação jurídica e aperfeiçoamento contínuo, com atuação voltada à análise técnica rigorosa e a soluções alinhadas aos objetivos de cada cliente."
+      },
+      {
+        "nome": "Beatriz Gasperini",
+        "papel": "Sócia fundadora",
+        "imagem": "/img/socia-beatriz.jpg",
+        "bio": "Advocacia moderna e estratégica, com condução próxima das demandas e compromisso com a excelência na prestação de serviços jurídicos."
+      },
+      {
+        "nome": "Fernando Borges",
+        "papel": "Sócio fundador",
+        "imagem": "/img/socio-fernando.jpg",
+        "bio": "Atuação multidisciplinar na condução de demandas empresariais, com visão ampla para identificar as melhores alternativas em cada situação."
+      }
+    ],
+    "avisoImagens": "Arquivos já renomeados por pessoa conforme mapeamento validado pela cliente (Raphaella = beatriz.png original; Beatriz = raphaella.png original). Confirmar com a cliente antes de publicar."
+  },
+  "compromissos": {
+    "rotulo": "06 — Nossos compromissos",
+    "lista": [
+      {
+        "titulo": "Ética e responsabilidade profissional",
+        "texto": "Atuação transparente, comprometida com a defesa dos interesses de quem confia no escritório."
+      },
+      {
+        "titulo": "Análise técnica rigorosa",
+        "texto": "Soluções construídas a partir da compreensão aprofundada da dinâmica de cada cliente."
+      },
+      {
+        "titulo": "Visão multidisciplinar",
+        "texto": "A atuação conjunta dos sócios amplia as alternativas e qualifica cada decisão jurídica."
+      }
+    ]
+  },
+  "artigos": {
+    "rotulo": "07 — Artigos jurídicos",
+    "titulo": "Nosso olhar sobre o direito.",
+    "ctaTodos": "Ver todos os artigos",
+    "lista": [
+      {
+        "tag": "Empresarial",
+        "data": "Ago 2026",
+        "titulo": "Acordo de sócios: as cláusulas que evitam o litígio",
+        "resumo": "O que definir antes do primeiro desentendimento — e por que o contrato social não basta."
+      },
+      {
+        "tag": "Trabalhista",
+        "data": "Jul 2026",
+        "titulo": "Rotinas preventivas: o que medir antes da reclamação chegar",
+        "resumo": "Como transformar passivo oculto em plano de ação com custo previsível."
+      },
+      {
+        "tag": "Saúde",
+        "data": "Jul 2026",
+        "titulo": "Negativa de cobertura pelo plano: o que fazer nas primeiras 48h",
+        "resumo": "Documentos, prazos e quando a tutela de urgência é o caminho."
+      }
+    ],
+    "nota": "Conteúdo de exemplo. Na implementação, alimentar via CMS."
+  },
+  "contato": {
+    "rotulo": "08 — Contato",
+    "titulo": "Vamos entender o seu cenário.",
+    "blocos": [
+      {
+        "titulo": "Atendimento",
+        "texto": "Reuniões por vídeo ou presenciais, agendadas conforme a demanda. Atuação em todo o país."
+      },
+      {
+        "titulo": "WhatsApp e telefone",
+        "texto": "(11) 91601-8848"
+      },
+      {
+        "titulo": "E-mail",
+        "texto": "apgbadvogados@gmail.com"
+      },
+      {
+        "titulo": "Correspondência",
+        "texto": "Rua Belgrado, 142 — Vila Moinho Velho\nSão Paulo / SP"
+      }
+    ],
+    "formulario": {
+      "titulo": "Solicitar atendimento",
+      "campos": [
+        {
+          "nome": "nome",
+          "rotulo": "Nome",
+          "tipo": "text",
+          "obrigatorio": true
+        },
+        {
+          "nome": "email",
+          "rotulo": "E-mail",
+          "tipo": "email",
+          "obrigatorio": true
+        },
+        {
+          "nome": "telefone",
+          "rotulo": "Telefone",
+          "tipo": "tel",
+          "obrigatorio": false
+        },
+        {
+          "nome": "mensagem",
+          "rotulo": "Como podemos ajudar",
+          "tipo": "textarea",
+          "rows": 4,
+          "obrigatorio": false
+        }
+      ],
+      "botao": "Enviar mensagem",
+      "linkAlternativo": "ou falar no WhatsApp",
+      "sucessoTitulo": "Mensagem enviada.",
+      "sucessoTexto": "Retornamos em até um dia útil. Para assuntos urgentes, fale com nossa equipe pelo WhatsApp.",
+      "sucessoBotao": "Enviar outra mensagem",
+      "aviso": "O envio deste formulário não constitui relação de cliente e advogado. Tratamos seus dados conforme a LGPD."
+    }
+  },
+  "ctaFinal": {
+    "rotulo": "Pronto para o próximo passo?",
+    "titulo": "Fale com um advogado e entenda suas opções.",
+    "cta": {
+      "rotulo": "Fale com nossa equipe",
+      "href": "https://wa.me/5511916018848"
+    }
+  },
+  "navegacao": [
+    {
+      "href": "#escritorio",
+      "rotulo": "Escritório",
+      "rotuloLongo": "O escritório"
+    },
+    {
+      "href": "#metodo",
+      "rotulo": "Como atuamos",
+      "rotuloLongo": "Como atuamos"
+    },
+    {
+      "href": "#areas",
+      "rotulo": "Áreas",
+      "rotuloLongo": "Áreas de atuação"
+    },
+    {
+      "href": "#manifesto",
+      "rotulo": "Manifesto",
+      "rotuloLongo": "Manifesto"
+    },
+    {
+      "href": "#socios",
+      "rotulo": "Sócios",
+      "rotuloLongo": "Sócios"
+    },
+    {
+      "href": "#artigos",
+      "rotulo": "Artigos",
+      "rotuloLongo": "Artigos jurídicos"
+    },
+    {
+      "href": "#contato",
+      "rotulo": "Contato",
+      "rotuloLongo": "Contato"
+    }
+  ]
+}
