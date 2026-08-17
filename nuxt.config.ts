@@ -9,7 +9,7 @@ export default defineNuxtConfig({
   // Usado por sitemap, robots e canonical. Trocar pelo domínio real via
   // NUXT_PUBLIC_SITE_URL no ambiente de deploy.
   site: {
-    url: process.env.NUXT_PUBLIC_SITE_URL || 'https://www.apgbadvogados.com.br',
+    url: process.env.NUXT_PUBLIC_SITE_URL || 'https://apgbadvogados.com.br',
     name: 'APGB Advogados',
   },
 
@@ -48,6 +48,6 @@ export default defineNuxtConfig({
     // Definir RESEND_API_KEY (ou NUXT_RESEND_API_KEY) no deploy para ativar o envio real.
     resendApiKey: process.env.RESEND_API_KEY || '',
     contactTo: 'apgbadvogados@gmail.com',
-    contactFrom: 'APGB Advogados <onboarding@resend.dev>',
+    contactFrom: 'APGB Advogados <contato@apgbadvogados.com.br>',
   },
 })
