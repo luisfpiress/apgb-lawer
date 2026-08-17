@@ -45,8 +45,9 @@ export default defineNuxtConfig({
 
   runtimeConfig: {
     // Envio do formulário (server/api/contact.post.ts).
-    // Definir RESEND_API_KEY (ou NUXT_RESEND_API_KEY) no deploy para ativar o envio real.
-    resendApiKey: process.env.RESEND_API_KEY || '',
+    // Definir NUXT_RESEND_API_KEY no ambiente (runtime) para ativar o envio real.
+    // Não ler process.env aqui: em build o valor seria embutido no bundle do servidor.
+    resendApiKey: '',
     contactTo: 'apgbadvogados@gmail.com',
     contactFrom: 'APGB Advogados <contato@apgbadvogados.com.br>',
   },
